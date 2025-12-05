@@ -1,0 +1,198 @@
+/* Importando fonte Inter (opcional, mas fica bonito) */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+:root {
+  --ifm-color-primary: #f25f4c; /* Seu Laranja Rebound */
+  --ifm-color-primary-dark: #d95544;
+  --ifm-color-primary-darker: #cc5040;
+  --ifm-color-primary-darkest: #a84233;
+  --ifm-color-primary-light: #f47f6f;
+  --ifm-color-primary-lighter: #f58f81;
+  --ifm-color-primary-lightest: #f8bea6;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-font-family-base: "Poppins", system-ui, -apple-system, sans-serif;
+  --ifm-code-background: #212121;
+  --ifm-background-surface-color: #111111;
+}
+
+[data-theme="dark"] {
+  --ifm-background-color: #0a0a0a;
+  --ifm-background-surface-color: #171717;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.1);
+  --ifm-code-background: #212121;
+  --ifm-background-surface-color: #111111;
+}
+
+[data-theme="light"] nav.navbar {
+  background-color: #f8f9fa !important;
+  border-bottom: 1px solid #e0e0e0 !important;
+}
+
+[data-theme="light"] footer.footer {
+  background-color: #f8f9fa !important;
+  border-top: 1px solid #e0e0e0 !important;
+  color: #212121;
+}
+
+[data-theme="light"] nav .navbar-icon {
+  background-color: #e0e0e0;
+  border: 1px solid #ccc;
+}
+
+[data-theme="light"] nav .navbar-icon:hover {
+  background-color: #d0d0d0;
+  border-color: #bbb;
+}
+
+[data-theme="light"] .markdown code {
+  background-color: #f5f5f5 !important;
+  border: 1px solid #e0e0e0;
+  color: #d63031;
+}
+
+[data-theme="light"] .theme-code-block {
+  background-color: #f8f9fa !important;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 0 5px 3px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .navbar-sidebar {
+  background-color: #ffffff !important;
+}
+
+[data-theme="light"] .navbar-sidebar__item {
+  color: #212121 !important;
+}
+
+[data-theme="light"] .menu {
+  background-color: #ffffff !important;
+}
+
+[data-theme="light"] .projectCard {
+  background: #ffffff;
+  border-color: #e0e0e0;
+}
+
+[data-theme="light"] .projectCard:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="light"] .contactSection {
+  background: #f8f9fa;
+  border-top-color: #e0e0e0;
+}
+
+[data-theme="light"] .contactCard {
+  background: #ffffff;
+  border-color: #e0e0e0;
+}
+
+[data-theme="light"] .contactCard:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.menu__link--active {
+  color: var(--ifm-color-primary);
+  background-color: rgba(242, 95, 76, 0.1);
+}
+
+.markdown code {
+  background-color: #212121 !important;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 3px 8px;
+  color: #f25f4c;
+}
+
+.markdown pre code {
+  padding: 12px 20px;
+}
+
+.theme-code-block {
+  background-color: #212121 !important;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+nav.navbar {
+  background-color: #111111 !important;
+  border-bottom: 1px solid #222222 !important;
+}
+
+footer.footer {
+  cursor: default;
+  background-color: #111111 !important;
+  border-top: 1px solid #222222 !important;
+}
+
+nav .navbar-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: #222;
+  border-radius: 50%;
+  border: 1px solid #333;
+  padding: 0;
+
+  transition: all ease-in-out 0.1s;
+}
+
+nav .navbar-icon:hover {
+  background-color: #333;
+  border-color: #444;
+}
+
+nav .navbar-icon img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+nav .navbar-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+nav .navbar-icon.github {
+  margin-right: 8px;
+}
+
+.navbar-sidebar .navbar__items {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-sidebar .navbar__items--right {
+  display: flex;
+  flex-direction: row !important;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.navbar-sidebar .navbar-icon {
+  margin: 0 !important;
+}
+
+[data-theme="light"] {
+  --ifm-background-color: #ffffff;
+  --ifm-background-surface-color: #f8f9fa;
+}
+
+[data-theme="light"] .main {
+  background-color: #ffffff;
+  color: #212121;
+}
+
+footer.footer {
+  margin-top: 0 !important;
+}
+
+.contactSection {
+  margin-bottom: 0 !important;
+  padding-bottom: 4rem !important;
+}
