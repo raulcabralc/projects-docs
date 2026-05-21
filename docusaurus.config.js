@@ -72,6 +72,12 @@ const config = {
             label: "Financial Calc",
           },
           {
+            type: "docSidebar",
+            sidebarId: "pgDashboardSidebar",
+            position: "left",
+            label: "PG Dashboard",
+          },
+          {
             type: "html",
             position: "right",
             value:

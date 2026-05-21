@@ -8,6 +8,12 @@ title: Introduction
 
 Financial Calc BR is a complete financial calculation library made for the Brazilian market.
 
+## Project Links
+
+- GitHub: https://github.com/raulcabralc/financial-calc-br
+- npm: https://www.npmjs.com/package/financial-calc-br
+- Issues: https://github.com/raulcabralc/financial-calc-br/issues
+
 ---
 
 It includes tools for:

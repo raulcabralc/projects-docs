@@ -132,6 +132,17 @@ export default function Home(): ReactNode {
                   </svg>
                 }
               />
+
+              <ProjectCard
+                title="PG Dashboard"
+                description="Plug-and-play PostgreSQL dashboard middleware for Express apps"
+                link="/docs/pg-dashboard/"
+                icon={
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 3C7.58 3 4 4.34 4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6c0-1.66-3.58-3-8-3Zm0 2c3.87 0 6 .99 6 1s-2.13 1-6 1-6-.99-6-1 2.13-1 6-1Zm6 13c-.28.34-2.39 1-6 1s-5.72-.66-6-1v-2.29C7.45 16.5 9.65 17 12 17s4.55-.5 6-1.29V18Zm0-5c-.28.34-2.39 1-6 1s-5.72-.66-6-1v-2.29C7.45 11.5 9.65 12 12 12s4.55-.5 6-1.29V13Zm-6-3c-3.61 0-5.72-.66-6-1V8.71C7.45 9.5 9.65 10 12 10s4.55-.5 6-1.29V9c-.28.34-2.39 1-6 1Z" />
+                  </svg>
+                }
+              />
             </div>
           </div>
         </section>
